@@ -1,0 +1,30 @@
+# OCR-specific Python requirements
+# Python version: 3.8+
+
+numpy
+opencv-python
+Pillow
+pdf2image
+PyPDF2
+paddleocr==3.3.0
+paddlepaddle==3.2.0
+paddlex==3.3.3
+# PaddleOCR depends on PaddlePaddle. Choose one of the following based on your environment.
+# - CPU only (recommended if you don't have CUDA):
+#   pip install paddlepaddle -i https://mirror.baidu.com/pypi/simple
+# - GPU (CUDA) users: install the matching `paddlepaddle-gpu` wheel for your CUDA version.
+# See https://www.paddlepaddle.org.cn/install/quick for exact commands.
+
+# PyTorch (required for CRAFT model)
+torch
+torchvision
+
+# Utilities / optional
+scipy
+scikit-image
+matplotlib
+
+# Note: Poppler (pdfinfo/pdftoppm) is a system dependency required by `pdf2image`.
+# It is NOT a Python package. Install on Windows with Chocolatey:
+#   choco install poppler
+# Or download binaries from: https://github.com/oschwartz10612/poppler-windows/releases

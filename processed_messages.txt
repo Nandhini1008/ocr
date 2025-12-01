@@ -1,0 +1,10 @@
+Processed Messages Log
+==================================================
+Started: 2025-10-18 22:13:43
+==================================================
+
+
+--- 2025-10-18 22:13:51 ---
+Fragments: ['ENGINEERING', 'COLLEGE', 'Rajalakshmi', '6718', 'Nagar,', '5506', 'Thandalam', 'Chenna', 'admin@rajalakshmi.edu.in', '602105', 'IDENTITY', 'ARD', 'NANDHINI', 'PRAKASH', 'REG.NO', 'B.Tech', 'Artificial', '31501105', 'Intelligence', 'Machine', 'Learning']
+Combined: Rajalakshmi Engineering College, located at Thandalam, Nagar, Chennai, six seven one eight, with contact email admin at rajalakshmi dot edu dot in, and pin code six zero two one zero five. This is an identity card belonging to Nandhini Prakash, registration number three one five zero one one zero five, pursuing B Tech in Artificial Intelligence and Machine Learning.
+--------------------------------------------------

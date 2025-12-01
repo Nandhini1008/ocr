@@ -1,0 +1,5 @@
+
+--- Frame 1 at 2025-10-19 08:14:50 ---
+Fragments: ['NANDHINI', 'PRAKASH', 'REG.NO', '231501105', '.', 'B.Tech.', 'Machine', 'Artificial', 'Learning', 'Intelligence']
+Combined: The student's name is Nandhini Prakash, registration number 231501105, and she is pursuing a B Tech degree in Machine Learning and Artificial Intelligence.
+--------------------------------------------------
